@@ -68,18 +68,18 @@
     "release": "turbo run build && changeset publish"
   },
   "devDependencies": {
-    "@arethetypeswrong/cli": "0.18.5",
+    "@arethetypeswrong/cli": "0.18.6",
     "@changesets/changelog-github": "^1.0.1",
-    "@changesets/cli": "^3.0.3",
+    "@changesets/cli": "^3.2.0",
     "@eslint/js": "^10.0.1",
     "@microsoft/eslint-formatter-sarif": "^3.1.0",
-    "eslint": "^10.14.0",
-    "globals": "^17.13.0",
-    "prettier": "^3.9.10",
+    "eslint": "^10.17.0",
+    "globals": "^17.15.0",
+    "prettier": "^3.10.3",
     "publint": "0.3.25",
-    "tsx": "^4.23.15",
-    "turbo": "^2.11.10",
+    "tsx": "^4.23.16",
+    "turbo": "^2.11.17",
     "typescript": "^6.0.3",
-    "typescript-eslint": "^8.72.1"
+    "typescript-eslint": "^8.76.0"
   }
 }
