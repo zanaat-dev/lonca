@@ -1,5 +1,15 @@
 # @lonca/hepsiburada
 
+## 1.4.1
+
+### Patch Changes
+
+- [#296](https://github.com/zanaat-dev/lonca/pull/296) [`33155fa`](https://github.com/zanaat-dev/lonca/commit/33155fa56ce5f18264c018f6929ea49c9093970b) Thanks [@keparlak](https://github.com/keparlak)! - The package now ships `AGENTS.md`, a short usage guide for AI coding agents: setup, pagination, asynchronous writes, errors, limits and testing. Point your agent at `node_modules/@lonca/<package>/AGENTS.md`. No code changes.
+  
+  <!-- tr
+  Paket artık AI coding agent'lar için kısa bir kullanım rehberi olan `AGENTS.md` dosyasıyla geliyor: kurulum, sayfalama, asenkron yazma işlemleri, hatalar, limitler ve test. Agent'ınızı `node_modules/@lonca/<paket>/AGENTS.md` dosyasına yönlendirin. Kod değişikliği yok.
+  -->
+
 ## 1.4.0
 
 ### Minor Changes

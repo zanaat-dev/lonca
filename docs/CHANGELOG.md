@@ -1,5 +1,13 @@
 # @lonca/docs
 
+## 0.0.31
+
+### Patch Changes
+
+- Updated dependencies [[`33155fa`](https://github.com/zanaat-dev/lonca/commit/33155fa56ce5f18264c018f6929ea49c9093970b)]:
+  - @lonca/trendyol@1.3.1
+  - @lonca/hepsiburada@1.4.1
+
 ## 0.0.30
 
 ### Patch Changes
