@@ -61,7 +61,7 @@ let result;
 do {
   await new Promise((r) => setTimeout(r, 2000));
   result = await client.listings.getPriceUpload(id);
-} while (result.status === 'PROCESSING');
+} while (result.status === 'Ready' || result.status === 'InProgress');
 
 for (const v of result.priceValidations ?? []) {
   console.warn(`${v.hepsiburadaSku}: ${v.type} ${v.minPrice}–${v.maxPrice}`);

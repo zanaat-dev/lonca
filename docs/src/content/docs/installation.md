@@ -26,6 +26,16 @@ pnpm add @lonca/n11 @lonca/core
 pnpm add @lonca/trendyol @lonca/hepsiburada @lonca/n11 @lonca/core
 ```
 
+## With an AI coding agent
+
+Each SDK package ships an `AGENTS.md`: setup, pagination, asynchronous writes, errors and limits on one page. Add a line to your project's `AGENTS.md` or `CLAUDE.md`:
+
+```md
+Before writing Trendyol code, read node_modules/@lonca/trendyol/AGENTS.md.
+```
+
+An agent without access to `node_modules` can read [`llms.txt`](/llms.txt) (an index of these docs) or [`llms-full.txt`](/llms-full.txt) (the guides in one file).
+
 ## Versioning
 
 Lonca uses [Changesets](https://github.com/changesets/changesets) for releases. Every package is at `1.0` or later and follows semver: breaking changes ship only in major versions, so a caret range is safe:

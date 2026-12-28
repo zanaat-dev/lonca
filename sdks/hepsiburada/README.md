@@ -61,6 +61,16 @@ for (const l of page.items) {
 }
 ```
 
+## Using an AI coding agent?
+
+The package ships [`AGENTS.md`](https://github.com/zanaat-dev/lonca/blob/main/sdks/hepsiburada/AGENTS.md), a short guide to the rules an agent tends to miss. Add this line to your project's `AGENTS.md` or `CLAUDE.md`:
+
+```md
+Before writing Hepsiburada code, read node_modules/@lonca/hepsiburada/AGENTS.md.
+```
+
+⭐ If Lonca saves you time, [star it on GitHub](https://github.com/zanaat-dev/lonca). It helps other developers find it.
+
 ## Authentication & environments
 
 Hepsiburada uses HTTP Basic Auth + a required `User-Agent`. Get `merchantId`, `username`, and `password` from [Merchant Portal](https://merchant.hepsiburada.com) → Settings → Integrations.
