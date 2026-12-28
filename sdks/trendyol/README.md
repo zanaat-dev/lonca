@@ -77,6 +77,16 @@ for await (const product of paginate((p) => client.products.list(p))) {
 }
 ```
 
+## Using an AI coding agent?
+
+The package ships [`AGENTS.md`](https://github.com/zanaat-dev/lonca/blob/main/sdks/trendyol/AGENTS.md), a short guide to the rules an agent tends to miss. Add this line to your project's `AGENTS.md` or `CLAUDE.md`:
+
+```md
+Before writing Trendyol code, read node_modules/@lonca/trendyol/AGENTS.md.
+```
+
+⭐ If Lonca saves you time, [star it on GitHub](https://github.com/zanaat-dev/lonca). It helps other developers find it.
+
 ## End-to-end flows
 
 ### Create a product

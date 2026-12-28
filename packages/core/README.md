@@ -40,6 +40,8 @@ pnpm add @lonca/core
 - **Errors are typed and tagged** — `err.code` plus a `retryable` boolean tells retry helpers what to do without sniffing messages.
 - **Logger is an interface, not an implementation** — wire your own (pino, winston, console). A no-op default is provided.
 
+⭐ If Lonca saves you time, [star it on GitHub](https://github.com/zanaat-dev/lonca). It helps other developers find it.
+
 ## Stability
 
 `1.x` — stable. Breaking changes ship only in major versions; see [Stability & versioning](https://lonca.zanaat.dev/stability/).

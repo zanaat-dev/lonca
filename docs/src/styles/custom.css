@@ -102,6 +102,12 @@ h4 {
   line-height: 1.5;
 }
 
+/* Star request at the end of the guides */
+.lonca-star {
+  margin-top: 1.5rem;
+  font-size: var(--sl-text-sm);
+}
+
 /* Site-wide "unofficial" disclaimer appended to the page footer */
 .lonca-unofficial-disclaimer {
   margin-top: 1.5rem;

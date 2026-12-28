@@ -185,11 +185,11 @@ const { id: priceUploadId } = await client.listings.uploadPrice([
 ]);
 ```
 
-Each upload returns `{ id }` straight away. That means **accepted, not applied**: Hepsiburada processes the batch in the background. Poll the matching `get*Upload(id)` until the status leaves `'Ready'` (queued); `'Done'` means applied, and the listing shows the new values only then:
+Each upload returns `{ id }` straight away. That means **accepted, not applied**: Hepsiburada processes the batch in the background. Poll the matching `get*Upload(id)` while the status is `'Ready'` (queued) or `'InProgress'` (being applied); `'Done'` means applied, and the listing shows the new values only then:
 
 ```ts
 let stockResult = await client.listings.getStockUpload(stockUploadId);
-while (stockResult.status === 'Ready') {
+while (stockResult.status === 'Ready' || stockResult.status === 'InProgress') {
   await new Promise((r) => setTimeout(r, 5000));
   stockResult = await client.listings.getStockUpload(stockUploadId);
 }

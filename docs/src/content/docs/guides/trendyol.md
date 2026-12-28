@@ -56,7 +56,7 @@ All list endpoints return `CursorPage<T>` with `items` + `nextCursor`. Use `pagi
 ```ts
 import { paginate } from '@lonca/trendyol';
 
-for await (const brand of paginate((cursor) => client.brands.list({ limit: 50, cursor }))) {
+for await (const brand of paginate((p) => client.brands.list({ ...p, limit: 50 }))) {
   console.log(brand.id, brand.name);
 }
 ```

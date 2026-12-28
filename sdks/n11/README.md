@@ -67,6 +67,16 @@ console.log(task!.successCount, task!.failCount);
 
 The [n11 guide](https://lonca.zanaat.dev/guides/n11/) walks through products, orders, questions, returns, errors and testing. Research notes, live findings and n11's answers to our questions are in [`RESEARCH.md`](RESEARCH.md).
 
+## Using an AI coding agent?
+
+The package ships [`AGENTS.md`](https://github.com/zanaat-dev/lonca/blob/main/sdks/n11/AGENTS.md), a short guide to the rules an agent tends to miss. Add this line to your project's `AGENTS.md` or `CLAUDE.md`:
+
+```md
+Before writing n11 code, read node_modules/@lonca/n11/AGENTS.md.
+```
+
+⭐ If Lonca saves you time, [star it on GitHub](https://github.com/zanaat-dev/lonca). It helps other developers find it.
+
 ## Things n11 does that you should know
 
 - **Every product write is an async task.** Per-SKU failures arrive later, with HTTP 200, in task details. Create tasks can take ~15 minutes.

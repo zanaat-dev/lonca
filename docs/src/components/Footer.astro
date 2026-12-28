@@ -3,9 +3,21 @@
 // last-updated, edit link) and append an "unofficial / not affiliated"
 // disclaimer to every documentation page.
 import Default from '@astrojs/starlight/components/Footer.astro';
+
+// Ask for a star where a reader has just finished something, not on every page.
+const isGuide = Astro.locals.starlightRoute.id.startsWith('guides/');
 ---
 
 <Default><slot /></Default>
+
+{
+  isGuide && (
+    <p class="lonca-star">
+      Did this guide help? <a href="https://github.com/zanaat-dev/lonca">Star Lonca on GitHub</a> so
+      other developers can find it.
+    </p>
+  )
+}
 
 <p class="lonca-unofficial-disclaimer">
   <strong>Unofficial.</strong> Lonca is an independent, community-maintained project — not affiliated

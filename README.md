@@ -34,12 +34,15 @@ for await (const pkg of paginate((p) => trendyol.orders.list({ ...p, status: 'Cr
 }
 ```
 
-- **Full API surface.** Trendyol: 14 resources, ~70 methods. Hepsiburada: 12 resources, 95 methods. Webhook parsing included.
+- **Full API surface.** Trendyol: 16 resources. Hepsiburada: 12 resources, 95 methods. Webhook parsing included.
 - **Production-checked.** Read-only contract probes compare live responses with the SDK types and the [OpenAPI specs](specs/), so we notice when a marketplace changes its API.
 - **Batteries included.** Typed errors (`AuthError`, `RateLimitError`, …), retries, rate limiting and pagination helpers from `@lonca/core`.
-- **Stable and MIT-licensed.** All three packages are 1.x; breaking changes ship only in major versions ([policy](https://lonca.zanaat.dev/stability/)).
+- **Ready for coding agents.** Each SDK ships an `AGENTS.md` with the rules agents tend to miss, and the docs have an [`llms.txt`](https://lonca.zanaat.dev/llms.txt).
+- **Stable and MIT-licensed.** All packages are 1.x; breaking changes ship only in major versions ([policy](https://lonca.zanaat.dev/stability/)).
 
 📚 [Docs](https://lonca.zanaat.dev) · ⏱️ [Trendyol in 30 minutes](https://lonca.zanaat.dev/guides/trendyol-in-30-minutes/) · 💬 [Discussions](https://github.com/zanaat-dev/lonca/discussions) · 🎃 [Good first issues](https://github.com/zanaat-dev/lonca/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22)
+
+⭐ If Lonca saves you time, [star it on GitHub](https://github.com/zanaat-dev/lonca). It helps other developers find it.
 
 > [!IMPORTANT]
 > **Unofficial & independent.** Lonca is a community-maintained project. It is **not** an official SDK and is not affiliated with, endorsed by, or supported by Trendyol, Hepsiburada, or any other marketplace named here. All product names, logos, and trademarks are the property of their respective owners.
@@ -77,12 +80,12 @@ Lonca aims to fill this gap with a community-maintained open standard.
 
 ## Packages
 
-| Package              | Description                                                                         | Status                                                                                                          |
-| -------------------- | ----------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------- |
-| `@lonca/core`        | Shared types, error hierarchy, retry / logger / rate-limiter                        | [![npm](https://img.shields.io/npm/v/@lonca/core.svg)](https://www.npmjs.com/package/@lonca/core)               |
-| `@lonca/trendyol`    | Trendyol Marketplace SDK — full surface (14 resources, ~70 methods, webhook helper) | [![npm](https://img.shields.io/npm/v/@lonca/trendyol.svg)](https://www.npmjs.com/package/@lonca/trendyol)       |
-| `@lonca/hepsiburada` | Hepsiburada Marketplace SDK — full dev-portal coverage (12 resources, 95 methods)   | [![npm](https://img.shields.io/npm/v/@lonca/hepsiburada.svg)](https://www.npmjs.com/package/@lonca/hepsiburada) |
-| `@lonca/n11`         | n11 Marketplace SDK — REST and SOAP in one client (10 resources, 37 methods)        | [![npm](https://img.shields.io/npm/v/@lonca/n11.svg)](https://www.npmjs.com/package/@lonca/n11)                 |
+| Package              | Description                                                                       | Status                                                                                                          |
+| -------------------- | --------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------- |
+| `@lonca/core`        | Shared types, error hierarchy, retry / logger / rate-limiter                      | [![npm](https://img.shields.io/npm/v/@lonca/core.svg)](https://www.npmjs.com/package/@lonca/core)               |
+| `@lonca/trendyol`    | Trendyol Marketplace SDK — full surface (16 resources, webhook helper)            | [![npm](https://img.shields.io/npm/v/@lonca/trendyol.svg)](https://www.npmjs.com/package/@lonca/trendyol)       |
+| `@lonca/hepsiburada` | Hepsiburada Marketplace SDK — full dev-portal coverage (12 resources, 95 methods) | [![npm](https://img.shields.io/npm/v/@lonca/hepsiburada.svg)](https://www.npmjs.com/package/@lonca/hepsiburada) |
+| `@lonca/n11`         | n11 Marketplace SDK — REST and SOAP in one client (10 resources, 37 methods)      | [![npm](https://img.shields.io/npm/v/@lonca/n11.svg)](https://www.npmjs.com/package/@lonca/n11)                 |
 
 📄 **OpenAPI specs**: [`specs/`](specs/) — curated per-service OpenAPI 3.0 documents for Hepsiburada (7 files, 67 operations) and Trendyol ([`specs/trendyol/`](specs/trendyol/): 13 files, 95 operations, covering every endpoint `@lonca/trendyol` calls). Both are captured from the marketplaces' developer portals and redistributed under the marketplaces' copyright. See [`specs/README.md`](specs/README.md).
 
